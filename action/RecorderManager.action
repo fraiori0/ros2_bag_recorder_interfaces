@@ -1,0 +1,11 @@
+# Request
+float64 max_duration # seconds
+float64 max_size # MegaBytes
+---
+# Result
+bool success
+string message
+---
+# Feedback
+float64 elapsed_time # seconds
+float64 size_mb # MegaBytes
